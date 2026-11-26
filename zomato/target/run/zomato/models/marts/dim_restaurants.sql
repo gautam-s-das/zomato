@@ -1,0 +1,15 @@
+
+  create or replace   view ZOMATO.STAGING.dim_restaurants
+  
+   as (
+    select 
+restaurant_id, 
+restaurant_name, 
+city, 
+cuisine, 
+rating, 
+rating_count, 
+cost_for_two
+from ZOMATO.staging.stg_restaurants
+  );
+

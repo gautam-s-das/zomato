@@ -1,0 +1,21 @@
+{
+  "target_dir": "D:\\DATA engineer projects\\gautam-zomato-dl\\zomato\\target",
+  "fingerprints": {
+    "semantic_manifest.json": {
+      "size": 234,
+      "modified_secs": 1794487927
+    },
+    "run_results.json": {
+      "size": 346,
+      "modified_secs": 1794488115
+    },
+    "manifest.json": {
+      "size": 676669,
+      "modified_secs": 1794488115
+    }
+  },
+  "write_source": "DirectWrite",
+  "context_dir": null,
+  "context_fingerprints": {},
+  "source_identity": null
+}
